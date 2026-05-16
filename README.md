@@ -1,0 +1,3 @@
+📌 Project Overview: The Mini Library Management System is a Python-based console application developed to manage library records efficiently. This project allows users to add books, issue books to students, return books, search for books, and generate reports. All records are stored permanently using CSV file handling.
+🎯 Learning Outcomes: This project helps beginners understand:1.Python functions 2.File handling 3. CSV operations 4. Menu-driven programs 5.Data management concepts
+🚀 Features: Add new books to the library. Display all available books. Issue books to students. Return issued books. Search books by: Book Name & Author Name. Generate library reports. Store records using CSV files
